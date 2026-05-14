@@ -1,0 +1,4 @@
+dataset/
+face_db.npy
+attendance.csv
+__pycache__/
